@@ -1,10 +1,10 @@
 Day 2
 Burp suite
-![1000069770](https://github.com/user-attachments/assets/d41efe05-5352-4c61-bbb4-6d7806ce7832)
-![1000069772](https://github.com/user-attachments/assets/b9b63eb4-bc89-475f-bed7-441b38b9169f)
-![1000069764](https://github.com/user-attachments/assets/9d550c91-6f78-424c-a0f5-c8de3435643d)
-![1000069766](https://github.com/user-attachments/assets/16a71506-b4f8-4915-97fc-f81b1b5c0d35)
-![1000069768](https://github.com/user-attachments/assets/9f0205dc-4d88-4ddd-8571-d82ce4c9043e)
+![1000069772](https://github.com/user-attachments/assets/8a5ff18b-1812-4031-9ad6-6f5e124777c0)
+![1000069768](https://github.com/user-attachments/assets/8a1f6f3c-be4c-41a7-b72a-c23a66020c94)
+![1000069770](https://github.com/user-attachments/assets/ce500ab0-5f97-4f10-bad0-5bb36b3aff1d)
+![1000069766](https://github.com/user-attachments/assets/42c5d780-cf4b-4110-8f2e-c1fb05965337)
+
 
 
 
